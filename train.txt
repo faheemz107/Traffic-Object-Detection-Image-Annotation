@@ -1,0 +1,7 @@
+data/obj_train_data/data annotation img 2.jpg
+data/obj_train_data/pexels-am83-img 4.jpg
+data/obj_train_data/pexels-freysteinn-img 3.jpg
+data/obj_train_data/pexels-mikebird-15610996.jpg
+data/obj_train_data/pexels-rakeshkumar-9767198.jpg
+data/obj_train_data/pexels-studderio-20139392.jpg
+data/obj_train_data/pexels-tkmanikuttan-32384410.jpg
